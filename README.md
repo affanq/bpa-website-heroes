@@ -3,16 +3,20 @@
 This is a **student-editable, static website foundation** for BPA event 955, Website Design Team.
 
 ## What is included
-- `index.html`: landing page
-- `heroes.html`: Hero Spotlight page
-- `impact.html`: Community Impact page
+- `index.html`: landing page with a three-slide heroes-in-action carousel
+- `heroes.html`: Hero Spotlight listing, with clickable hero cards
+- `hero-01.html`, `hero-02.html`, `hero-03.html`: individual hero stories with their own Community Impact sections
+- `impact.html`: compatibility page for old links, pointing visitors to each hero's impact
 - `get-involved.html`: Get Involved page, with a demo-only nomination form
 - `css/styles.css`: design tokens, responsive layout, reusable styles
-- `js/main.js`: mobile navigation, dynamic footer year, demo form behavior
+- `css/themes.css`: vibrant theme palettes, typography, and theme-picker styling
+- `js/main.js`: mobile navigation, homepage carousel, dynamic footer year, demo form behavior
 - `assets/`: location for team-created images, video, icons, and other media
 - `documentation/`: brand, research, citation, AI-use, and QA templates
 
-The three subpages are selected from the event's allowed page types. The team can replace or add pages, for example Why They Matter, Photo Gallery, Interview/Q&A, Resources & Links, or a full Nomination Page.
+The main menu contains Home, Hero Spotlight, and Get Involved. Community Impact is nested within each hero's detail page, not a separate main-menu destination. Each detail page has a back link to Hero Spotlight and a direct `#community-impact` link. The pages use the event's allowed page types; verify the final structure against the current event requirements.
+
+To edit a hero, update both their summary card in `heroes.html` and their corresponding detail page. To add a hero, copy a detail page, give it a unique filename, and add a matching linked card to the Spotlight listing. Keep all profile content clearly marked as placeholder until the team has verified it.
 
 ## Important design choice
 This starter uses **plain HTML, CSS, and JavaScript with no external libraries or network dependencies**. That makes the initial version easy to open locally and test without internet access. Students can still use Replit as their editor. If the team later decides to add Bootstrap, download and include the Bootstrap files locally rather than relying on a CDN for the competition build.
@@ -23,6 +27,25 @@ This starter uses **plain HTML, CSS, and JavaScript with no external libraries o
 3. Open `index.html` in a browser to preview it. For local development, a simple static server or Replit preview is also fine.
 4. Edit the CSS variables at the top of `css/styles.css` to establish the team's final visual identity.
 5. Replace all bracketed placeholders and sample text with verified team research and original content.
+
+## Homepage carousel photos
+The homepage carousel has three clearly labeled photo placeholders. It advances every five seconds, with previous/next buttons, slide selectors, and a pause/play button. Hovering or focusing within the carousel temporarily stops rotation; choosing a slide pauses it until Play is selected and the pointer/focus leaves the carousel. Rotation also stops in a hidden browser tab and starts paused for visitors who prefer reduced motion.
+
+To add photos, save your three approved images in `assets/`. In each `.carousel-slide` in `index.html`, replace the entire `.carousel-placeholder` div with an image, for example:
+
+```html
+<img src="assets/hero-action-01.jpg" alt="[Describe the actual hero and action shown]">
+```
+
+Use the corresponding filename for each slide, write meaningful alt text, and update each `figcaption` with accurate context and any required credit. Landscape photos work well; images fill the frame and may be cropped. Without JavaScript, the first slide remains visible and the inactive controls stay hidden.
+
+## Color themes
+The theme picker offers three color directions with the same rounded sans-serif fonts and component styling:
+- **Clean & Bold**: mostly white and cool neutrals, with one strong cobalt-blue accent.
+- **Warm & Natural**: cream, terracotta, forest green, and sand.
+- **Rich & Modern**: navy, teal, and copper.
+
+Rich & Modern is the default. Theme selections remain saved when browser storage is available; a saved selection from the retired palettes falls back to Rich & Modern. Edit palette tokens in `css/themes.css` and visible option names in `js/main.js`.
 
 ## Before presenting or submitting
 - Replace the illustrative "Everyday Impact" name, EI mark, colors, and typography if the team chooses a different brand.

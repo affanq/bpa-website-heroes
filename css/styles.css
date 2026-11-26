@@ -32,7 +32,7 @@ img, video { max-width: 100%; height: auto; }
 .brand-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px 12px 12px 4px; background: var(--color-primary); color: white; font-family: var(--font-heading); font-size: 15px; }
 .primary-nav { display: flex; align-items: center; gap: 28px; }
 .primary-nav a { color: var(--color-muted); font-size: .92rem; font-weight: 700; text-decoration: none; padding: 8px 0; border-bottom: 2px solid transparent; }
-.primary-nav a:hover, .primary-nav a[aria-current="page"] { color: var(--color-primary); border-color: var(--color-gold); }
+.primary-nav a:hover, .primary-nav a[aria-current] { color: var(--color-primary); border-color: var(--color-gold); }
 .menu-toggle { display: none; border: 1px solid var(--color-line); background: white; border-radius: 8px; padding: 8px 12px; font: inherit; }
 .hero { overflow: hidden; background: var(--color-paper); padding: 76px 0 82px; }
 .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 56px; }
@@ -52,12 +52,25 @@ p { margin-top: 0; }
 .button-primary:hover { background: var(--color-primary-dark); }
 .button-outline { border-color: var(--color-primary); color: var(--color-primary); }
 .button-light { background: var(--color-white); color: var(--color-primary); }
-.hero-art { min-height: 390px; position: relative; display: grid; place-items: center; border-radius: 48% 48% 22px 22px; background: #d9e2d9; overflow: hidden; }
-.art-sun { position: absolute; width: 190px; height: 190px; border-radius: 50%; background: var(--color-gold); top: 34px; right: 45px; }
-.art-circle { position: absolute; width: 270px; height: 270px; border-radius: 50%; background: var(--color-primary); bottom: -100px; left: -45px; opacity: .94; }
-.art-card { position: relative; z-index: 1; display: flex; align-items: center; gap: 16px; padding: 24px 28px; border-radius: 15px; background: var(--color-white); box-shadow: var(--shadow-soft); color: var(--color-primary); font-family: var(--font-heading); font-size: 1.55rem; line-height: 1.2; transform: rotate(-4deg); }
-.art-symbol { color: var(--color-terra); font-size: 3rem; }
-.art-note { position: absolute; z-index: 1; bottom: 9px; right: 14px; max-width: 220px; color: var(--color-primary); font-size: .7rem; text-align: right; }
+.hero-carousel { min-width: 0; }
+.carousel-viewport { position: relative; aspect-ratio: 6 / 5; border-radius: 48% 48% 22px 22px; background: var(--color-paper); overflow: hidden; }
+.carousel-slide { position: absolute; inset: 0; margin: 0; }
+.carousel-slide img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.carousel-placeholder { display: flex; height: 100%; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 30px 20px 100px; background: linear-gradient(135deg, var(--color-image-start, #d9e2d9), var(--color-image-end, #f0d8bd)); color: var(--color-primary); text-align: center; }
+.carousel-photo-number { display: grid; place-items: center; width: 80px; height: 80px; border-radius: 50%; background: var(--color-gold); font-family: var(--font-heading); font-size: 2.3rem; }
+.carousel-placeholder p { margin: 0; font-weight: 800; }
+.carousel-placeholder small { font-size: .75rem; font-weight: 400; }
+.carousel-slide figcaption { position: absolute; right: 18px; bottom: 18px; left: 18px; padding: 16px 18px; border-radius: 12px; background: var(--color-white); color: var(--color-primary); box-shadow: var(--shadow-soft); font-family: var(--font-heading); font-size: clamp(1.1rem, 2vw, 1.5rem); line-height: 1.3; text-align: center; }
+.carousel-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; }
+.carousel-controls[hidden] { display: none; }
+.carousel-controls button { min-width: 44px; min-height: 44px; border: 1px solid var(--color-line); border-radius: 999px; background: var(--color-white); color: var(--color-primary); font: inherit; font-weight: 800; cursor: pointer; }
+.carousel-controls button:hover { border-color: var(--color-primary); }
+.carousel-controls button:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.carousel-controls .carousel-rotation { padding: 8px 14px; font-size: .8rem; }
+.carousel-dots { display: flex; }
+.carousel-dots button { position: relative; border: 0; background: transparent; }
+.carousel-dots button::after { content: ""; position: absolute; inset: 16px; border: 2px solid var(--color-primary); border-radius: 50%; }
+.carousel-dots button[aria-current="true"]::after { background: var(--color-primary); }
 .section { padding-top: 84px; padding-bottom: 84px; }
 .section-heading { max-width: 700px; margin: 0 auto 38px; text-align: center; }
 .section-heading p:last-child { color: var(--color-muted); }
@@ -82,6 +95,10 @@ p { margin-top: 0; }
 .page-hero h1 { font-size: clamp(2.7rem, 5vw, 4.2rem); }
 .profile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
 .profile-card { overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-card); box-shadow: var(--shadow-soft); }
+.profile-link { display: block; height: 100%; text-decoration: none; }
+.profile-link:hover .text-link { text-decoration: underline; }
+.profile-link:focus-visible { outline: 3px solid var(--color-primary); outline-offset: -3px; }
+.profile-detail-grid { display: grid; grid-template-columns: 1fr 1.4fr; align-items: start; gap: 40px; }
 .image-placeholder { min-height: 240px; display: grid; place-items: center; padding: 20px; background: linear-gradient(135deg, #d9e2d9, #f0d8bd); color: var(--color-primary); text-align: center; font-weight: 800; }
 .profile-body { padding: 27px; }
 .profile-body h2 { font-size: 2rem; }
@@ -114,8 +131,7 @@ p { margin-top: 0; }
   .primary-nav.is-open { display: flex; }
   .primary-nav a { padding: 10px 4px; }
   .hero { padding: 52px 0; }
-  .hero-grid, .stat-inner { grid-template-columns: 1fr; gap: 34px; }
-  .hero-art { min-height: 280px; }
+  .hero-grid, .stat-inner, .profile-detail-grid { grid-template-columns: 1fr; gap: 34px; }
   .card-grid.three, .impact-grid, .profile-grid { grid-template-columns: 1fr; }
   .section { padding-top: 60px; padding-bottom: 60px; }
   .callout-inner { align-items: flex-start; flex-direction: column; }

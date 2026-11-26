@@ -19,7 +19,6 @@
       <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
         <a href="heroes.html">Hero Spotlight</a>
-        <a href="impact.html">Community Impact</a>
         <a href="get-involved.html">Get Involved</a>
       </nav>
     </div>
@@ -37,10 +36,31 @@
             <a class="button button-outline" href="get-involved.html">Get involved</a>
           </div>
         </div>
-        <div class="hero-art" role="img" aria-label="Decorative illustration placeholder showing a group of community members">
-          <div class="art-sun"></div><div class="art-circle"></div>
-          <div class="art-card"><span class="art-symbol">✳</span><span>Small acts.<br>Lasting impact.</span></div>
-          <p class="art-note">Replace this illustration with an original team-created image.</p>
+        <div class="hero-carousel" role="region" aria-roledescription="carousel" aria-label="Heroes in action">
+          <div class="carousel-viewport" id="hero-slides" aria-live="off" aria-atomic="true">
+            <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+              <div class="carousel-placeholder"><span class="carousel-photo-number" aria-hidden="true">01</span><p>Hero in action<br><small>Add your first approved photo here</small></p></div>
+              <figcaption>Small acts. Lasting impact.</figcaption>
+            </figure>
+            <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" hidden>
+              <div class="carousel-placeholder"><span class="carousel-photo-number" aria-hidden="true">02</span><p>Hero in action<br><small>Add your second approved photo here</small></p></div>
+              <figcaption>Showing up for our community.</figcaption>
+            </figure>
+            <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" hidden>
+              <div class="carousel-placeholder"><span class="carousel-photo-number" aria-hidden="true">03</span><p>Hero in action<br><small>Add your third approved photo here</small></p></div>
+              <figcaption>Making a difference, together.</figcaption>
+            </figure>
+          </div>
+          <div class="carousel-controls" hidden>
+            <button class="carousel-rotation" type="button" aria-controls="hero-slides">Pause slideshow</button>
+            <button class="carousel-previous" type="button" aria-label="Previous slide" aria-controls="hero-slides"><span aria-hidden="true">←</span></button>
+            <div class="carousel-dots" role="group" aria-label="Choose a slide">
+              <button type="button" aria-label="Show slide 1" aria-controls="hero-slides" aria-current="true"></button>
+              <button type="button" aria-label="Show slide 2" aria-controls="hero-slides"></button>
+              <button type="button" aria-label="Show slide 3" aria-controls="hero-slides"></button>
+            </div>
+            <button class="carousel-next" type="button" aria-label="Next slide" aria-controls="hero-slides"><span aria-hidden="true">→</span></button>
+          </div>
         </div>
       </div>
     </section>
@@ -61,8 +81,8 @@
         <article class="feature-card">
           <div class="icon-disc" aria-hidden="true">✳</div>
           <h3>Change that matters</h3>
-          <p>Learn how everyday contributions create meaningful community outcomes over time.</p>
-          <a class="text-link" href="impact.html">See the impact <span aria-hidden="true">→</span></a>
+          <p>Choose a hero to learn how their contributions create meaningful community outcomes over time.</p>
+          <a class="text-link" href="heroes.html">Explore each hero's impact <span aria-hidden="true">→</span></a>
         </article>
         <article class="feature-card">
           <div class="icon-disc" aria-hidden="true">＋</div>

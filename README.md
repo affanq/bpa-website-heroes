@@ -21,6 +21,8 @@ To edit a hero, update both their summary card in `heroes.html` and their corres
 
 The three current profiles are Vijay Shah (`hero-01.html`), Mr. Rehan Ahmad (`hero-02.html`), and Ms Shelli (`hero-03.html`). Ms Shelli's role, story, community impact, and portrait still need to be supplied and verified.
 
+The homepage introduces the wider community-hero project, features Vijay and Rehan in separate cards alongside "Everyone can help," and links to the full Hero Spotlight listing. Add Ms Shelli to homepage features once her story is ready; the carousel placeholders can be replaced with approved action photos from both featured heroes.
+
 Rehan Ahmad's profile uses his submitted interview responses, adapted for a general audience and explicitly labeled as non-verbatim, with a small source note beside the interview. Before publication, confirm his approval of the adapted wording, the interview date, and portrait permission. His page does not include a statistics band because the supplied responses do not include quantified project results. Only add an impact metric when its scope, date, and source can be verified; an employment start date is not an impact metric.
 
 ## Compact hero profiles

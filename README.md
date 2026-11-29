@@ -10,7 +10,7 @@ This is a **student-editable, static website foundation** for BPA event 955, Web
 - `get-involved.html`: Get Involved page with practical ways to contribute
 - `nominate-a-hero.html`: Nominate a Hero page with a demo-only nomination form
 - `css/styles.css`: design tokens, responsive layout, reusable styles
-- `css/themes.css`: vibrant theme palettes, typography, and theme-picker styling
+- `css/themes.css`: permanent Rich & Modern palette, typography, and component styling
 - `js/main.js`: mobile navigation, homepage carousel, dynamic footer year, demo form behavior
 - `assets/`: location for team-created images, video, icons, and other media
 - `documentation/`: brand, research, citation, AI-use, and QA templates
@@ -21,7 +21,7 @@ To edit a hero, update both their summary card in `heroes.html` and their corres
 
 The three current profiles are Vijay Shah (`hero-01.html`), Mr. Rehan Ahmed (`hero-02.html`), and Ms Shelli (`hero-03.html`). Ms Shelli's role, story, community impact, and portrait still need to be supplied and verified.
 
-The homepage introduces the wider community-hero project, features Vijay and Rehan in separate cards alongside "Everyone can help," and links to the full Hero Spotlight listing. Add Ms Shelli to homepage features once her story is ready; the carousel placeholders can be replaced with approved action photos from both featured heroes.
+The homepage introduces the wider community-hero project. Its "Behind the impact" boxes present editorial themes from Vijay and Rehan's interviews, not quotations, profile summaries, or action advice. One shared link leads to the full Hero Spotlight listing. The carousel placeholders can be replaced with approved action photos from both heroes; include Ms Shelli once her story is ready.
 
 Rehan Ahmed's profile uses his submitted interview responses, adapted for a general audience and explicitly labeled as non-verbatim, with a small source note beside the interview. Before publication, confirm his approval of the adapted wording, the interview date, and portrait permission. His page does not include a statistics band because the supplied responses do not include quantified project results. Only add an impact metric when its scope, date, and source can be verified; an employment start date is not an impact metric.
 
@@ -37,7 +37,7 @@ This starter uses **plain HTML, CSS, and JavaScript with no external libraries o
 1. Extract the ZIP.
 2. Open the folder in Replit or Visual Studio Code.
 3. Open `index.html` in a browser to preview it. For local development, a simple static server or Replit preview is also fine.
-4. Edit the CSS variables at the top of `css/styles.css` to establish the team's final visual identity.
+4. Edit layout variables in `css/styles.css` and palette and typography variables in `css/themes.css` to establish the team's final visual identity.
 5. Replace all bracketed placeholders and sample text with verified team research and original content.
 
 ## Homepage carousel photos
@@ -51,13 +51,8 @@ To add photos, save your three approved images in `assets/`. In each `.carousel-
 
 Use the corresponding filename for each slide, write meaningful alt text, and update each `figcaption` with accurate context and any required credit. Landscape photos work well; images fill the frame and may be cropped. Without JavaScript, the first slide remains visible and the inactive controls stay hidden.
 
-## Color themes
-The theme picker offers three color directions with the same rounded sans-serif fonts and component styling:
-- **Clean & Bold**: mostly white and cool neutrals, with one strong cobalt-blue accent.
-- **Warm & Natural**: cream, terracotta, forest green, and sand.
-- **Rich & Modern**: navy, teal, and copper.
-
-Rich & Modern is the default. Theme selections remain saved when browser storage is available; a saved selection from the retired palettes falls back to Rich & Modern. Edit palette tokens in `css/themes.css` and visible option names in `js/main.js`.
+## Color theme
+Rich & Modern is the permanent theme: navy, teal, and copper with rounded sans-serif fonts. Every page links directly to `css/themes.css`, so the styling also works without JavaScript. There is no theme selector or saved-theme handling; previous browser selections no longer affect the appearance. Edit the palette and typography tokens in `css/themes.css`.
 
 ## Before presenting or submitting
 - Replace the illustrative "Everyday Impact" name, EI mark, colors, and typography if the team chooses a different brand.

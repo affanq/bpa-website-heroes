@@ -115,11 +115,14 @@ p { margin-top: 0; }
 .stat-inner p:last-child { max-width: 650px; color: #d3ded8; }
 .stat-placeholder { display: grid; place-items: center; min-height: 180px; padding: 20px; border: 1px dashed rgba(255,255,255,.6); border-radius: 18px; text-align: center; }
 .stat-placeholder span { color: var(--color-gold); font-family: var(--font-heading); font-size: 4rem; }
+.stat-placeholder .stat-value-wide { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .stat-placeholder small { color: #d3ded8; }
 .section-tint { background: var(--color-paper); }
+.interview-qa article + article { margin-top: 30px; }
+.interview-qa blockquote { margin: 0; color: var(--color-muted); }
 .nomination-form { display: grid; gap: 10px; margin-top: 28px; }
 .nomination-form label { margin-top: 10px; font-weight: 800; }
-.nomination-form input[type="text"], .nomination-form textarea { width: 100%; padding: 13px 14px; border: 1px solid #aebbb4; border-radius: 9px; background: white; color: var(--color-ink); font: inherit; }
+.nomination-form input[type="text"], .nomination-form input[type="email"], .nomination-form input[type="tel"], .nomination-form textarea { width: 100%; padding: 13px 14px; border: 1px solid #aebbb4; border-radius: 9px; background: white; color: var(--color-ink); font: inherit; }
 .nomination-form input:focus, .nomination-form textarea:focus { outline: 3px solid rgba(231,164,91,.45); border-color: var(--color-primary); }
 .nomination-form .consent { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
 .nomination-form .consent input { margin-top: 7px; }

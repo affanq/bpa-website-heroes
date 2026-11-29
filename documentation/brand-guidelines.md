@@ -3,7 +3,9 @@
 > The starter's "Everyday Impact" identity is only a placeholder. Students should make and document their own design decisions.
 
 ## 1. Brand foundation
-- Project / website name:
+- Project / website name: Everyday Impact
+- Tagline: Celebrating the good among us.
+- Tagline placement: Homepage eyebrow above the main headline and the footer on every page. Keep the header limited to the name and logo.
 - One-sentence purpose:
 - Intended audience:
 - Desired audience feeling:

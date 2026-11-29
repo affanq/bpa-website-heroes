@@ -19,6 +19,15 @@ The main menu contains Home, Hero Spotlight, Get Involved, and Nominate a Hero. 
 
 To edit a hero, update both their summary card in `heroes.html` and their corresponding detail page. To add a hero, copy a detail page, give it a unique filename, and add a matching linked card to the Spotlight listing. Keep all profile content clearly marked as placeholder until the team has verified it.
 
+The three current profiles are Vijay Shah (`hero-01.html`), Mr. Rehan Ahmad (`hero-02.html`), and Ms Shelli (`hero-03.html`). Ms Shelli's role, story, community impact, and portrait still need to be supplied and verified.
+
+Rehan Ahmad's profile uses his submitted interview responses, adapted for a general audience and explicitly labeled as non-verbatim, with a small source note beside the interview. Before publication, confirm his approval of the adapted wording, the interview date, and portrait permission. His page does not include a statistics band because the supplied responses do not include quantified project results. Only add an impact metric when its scope, date, and source can be verified; an employment start date is not an impact metric.
+
+## Compact hero profiles
+Vijay Shah's and Rehan Ahmad's pages use a shared `profile-intro` section for the portrait, name, role, and a two-sentence summary. Each has three concise `impact-summary` boxes without step numbering or a repeated name heading, followed by the full interview and a small source note instead of a separate statistics band.
+
+Vijay's school-growth figures remain in his impact boxes, attributed to his interview. Rehan's boxes describe areas supported through HHRD, not measured outcome totals. Both interviews are unchanged. Vijay's page also retains the `profile-compact` body class for tighter spacing elsewhere; Ms Shelli's page keeps the original layout.
+
 ## Important design choice
 This starter uses **plain HTML, CSS, and JavaScript with no external libraries or network dependencies**. That makes the initial version easy to open locally and test without internet access. Students can still use Replit as their editor. If the team later decides to add Bootstrap, download and include the Bootstrap files locally rather than relying on a CDN for the competition build.
 

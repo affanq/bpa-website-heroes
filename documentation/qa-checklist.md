@@ -18,6 +18,19 @@ Use this checklist throughout development and again before submission.
 - [ ] AI usage is documented in accordance with current BPA policy.
 - [ ] No placeholder text or fabricated statistics remain.
 
+### Outstanding profile checks
+These checks were moved out of the visitor-facing pages; removing the notices does not mean approval has been obtained.
+
+- [ ] Confirm permission for Vijay Shah's portrait and the Humanist Academy classroom photo, including releases for identifiable students where required.
+- [ ] Confirm Vijay Shah's interview date and add it to the source note.
+- [ ] Obtain an approved portrait of Rehan Ahmed to replace the initials graphic on his profile and Spotlight card.
+- [ ] Confirm permission for the HHRD relief-work photo.
+- [ ] Confirm Rehan Ahmed's interview date and add it to the source note.
+- [ ] Obtain Rehan Ahmed's approval of the adapted interview wording.
+- [ ] Confirm Ma'ruf Dallas's permission for Fuad Dadabhoy's portrait and organization details.
+- [ ] Complete Fuad Dadabhoy's interview, confirm its date, and replace the coming-soon section with approved answers.
+- [ ] Keep sources and image permissions up to date in the Works Cited documentation.
+
 ## Design and usability
 - [ ] Visual identity is consistent across pages.
 - [ ] Navigation is obvious and consistent.

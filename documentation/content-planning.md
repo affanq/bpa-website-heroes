@@ -11,7 +11,7 @@
 - Vijay Shah (Friday after school) 
 - Brinda Shah (written responses received; confirm interview date and publication permissions)
 - Sabana (Yet to schedule)
-- Ms. Shelli (written responses received; confirm preferred public name, response date, and publication permissions)
+- Ms. Shelli (written responses and school leadership details received; confirm preferred public name, response date, school details, and publication permissions)
 - Kimberly Shaw, a Muslim Revert commercial real estate agent (Yet to schedule)
 - Yassin Barry, an executive banker who now holds a seat on the board of directors in the Vista Bank Group (Yet to schedule)
 - Musa Jagne, who is a managing director and one of the founders of Hardin & Associates Consulting (Yet to schedule) 

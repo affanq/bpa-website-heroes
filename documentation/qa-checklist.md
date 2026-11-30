@@ -31,6 +31,7 @@ These checks were moved out of the visitor-facing pages; removing the notices do
 - [ ] Confirm photographer credits, publication permission, and any needed attendee releases for Brinda Shah's event photos.
 - [ ] Confirm photographer credit and publication permission for Brinda Shah's portrait.
 - [ ] Confirm Ms. Shelli's preferred public name, response date, and approval of the edited interview text.
+- [ ] Confirm Ms. Shelli's parents' committee leadership and school-event volunteering details.
 - [ ] Verify the source and translation of the Carl Jung quotation in Ms. Shelli's response.
 - [ ] Obtain an approved portrait of Ms. Shelli and confirm permission to publish it.
 - [ ] Confirm Ma'ruf Dallas's permission for Fuad Dadabhoy's portrait and organization details.

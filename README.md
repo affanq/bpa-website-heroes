@@ -5,21 +5,22 @@ This is a **student-editable, static website foundation** for BPA event 955, Web
 ## What is included
 - `index.html`: landing page with a three-slide heroes-in-action carousel
 - `heroes.html`: Hero Spotlight listing, with clickable hero cards
-- `hero-01.html`, `hero-02.html`, `hero-03.html`: individual hero stories with their own Community Impact sections
+- `hero-01.html` through `hero-05.html`: individual hero stories with their own Community Impact sections
 - `impact.html`: compatibility page for old links, pointing visitors to each hero's impact
 - `get-involved.html`: Get Involved page with practical ways to contribute
 - `nominate-a-hero.html`: Nominate a Hero page with a demo-only nomination form
+- `about.html`: student team, project process, and source / permission transparency
 - `css/styles.css`: design tokens, responsive layout, reusable styles
 - `css/themes.css`: permanent Rich & Modern palette, typography, and component styling
 - `js/main.js`: mobile navigation, homepage carousel, dynamic footer year, demo form behavior
 - `assets/`: location for team-created images, video, icons, and other media
 - `documentation/`: brand, research, citation, AI-use, and QA templates
 
-The main menu contains Home, Hero Spotlight, Get Involved, and Nominate a Hero. Community Impact is nested within each hero's detail page, not a separate main-menu destination. Each detail page has a back link to Hero Spotlight and a direct `#community-impact` link. The pages use the event's allowed page types; verify the final structure against the current event requirements.
+The main menu contains Home, Hero Spotlight, Get Involved, Nominate a Hero, and About. Community Impact is nested within each hero's detail page, not a separate main-menu destination. Each detail page has a back link to Hero Spotlight and a direct `#community-impact` link. The pages use the event's allowed page types; verify the final structure against the current event requirements.
 
 To edit a hero, update both their summary card in `heroes.html` and their corresponding detail page. To add a hero, copy a detail page, give it a unique filename, and add a matching linked card to the Spotlight listing. Keep all profile content clearly marked as placeholder until the team has verified it.
 
-The three current profiles are Vijay Shah (`hero-01.html`), Mr. Rehan Ahmed (`hero-02.html`), and Fuad Dadabhoy, Executive Director of Ma'ruf Dallas (`hero-03.html`). Fuad's profile currently uses organization details and a portrait from marufdallas.com; his interview section is pending. Confirm Ma'ruf Dallas's permission, credit the source on the Works Cited page, and replace the pending section with his approved answers.
+The five current profiles are Vijay Shah (`hero-01.html`), Mr. Rehan Ahmed (`hero-02.html`), Brinda Shah (`hero-04.html`), Ms. Shelli (`hero-05.html`), and Fuad Dadabhoy, Executive Director of Ma'ruf Dallas (`hero-03.html`). Brinda's profile uses her written interview responses, portrait, and five community/event photos; confirm the response date, final wording, photo credits, and publication permissions before submission. Ms. Shelli's profile uses written responses; confirm her preferred public name, response date, final wording, the Carl Jung quotation source, and portrait permission before submission. Fuad's profile currently uses organization details and a portrait from marufdallas.com; his interview section is pending. Confirm Ma'ruf Dallas's permission, credit the source on the Works Cited page, and replace the pending section with his approved answers.
 
 Visitor-facing pages omit developer instructions and publication checklists. Outstanding permissions, interview dates, and approvals are tracked in `documentation/qa-checklist.md`; their removal from the pages does not imply those checks are complete. Rehan's missing portrait is represented by initials, and Fuad's interview has a visitor-facing coming-soon notice. Source credits, interview adaptation notes, and the nomination form's demo warning remain visible.
 

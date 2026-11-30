@@ -27,6 +27,12 @@ These checks were moved out of the visitor-facing pages; removing the notices do
 - [ ] Confirm permission for the HHRD relief-work photo.
 - [ ] Confirm Rehan Ahmed's interview date and add it to the source note.
 - [ ] Obtain Rehan Ahmed's approval of the adapted interview wording.
+- [ ] Confirm Brinda Shah's response date and approval of the edited interview text.
+- [ ] Confirm photographer credits, publication permission, and any needed attendee releases for Brinda Shah's event photos.
+- [ ] Confirm photographer credit and publication permission for Brinda Shah's portrait.
+- [ ] Confirm Ms. Shelli's preferred public name, response date, and approval of the edited interview text.
+- [ ] Verify the source and translation of the Carl Jung quotation in Ms. Shelli's response.
+- [ ] Obtain an approved portrait of Ms. Shelli and confirm permission to publish it.
 - [ ] Confirm Ma'ruf Dallas's permission for Fuad Dadabhoy's portrait and organization details.
 - [ ] Complete Fuad Dadabhoy's interview, confirm its date, and replace the coming-soon section with approved answers.
 - [ ] Keep sources and image permissions up to date in the Works Cited documentation.

@@ -6,6 +6,12 @@
 - Research and content lead: interviews, fact-checking, writing, citations.
 - Media and QA lead: photography/graphics permissions, asset organization, browser and accessibility testing.
 
+## Current team roles
+- Myra Qureshi — Content & Development Lead.
+- Haya Rahman — Communications Lead.
+- Faiza — Design Lead.
+- Keeyan — Project Support.
+
 Every member should understand the complete website, not only their assigned section.
 
 ## Two-week schedule

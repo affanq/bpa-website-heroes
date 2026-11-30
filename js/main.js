@@ -14,6 +14,13 @@ document.addEventListener("DOMContentLoaded", () => {
     element.textContent = new Date().getFullYear();
   });
 
+  document.querySelectorAll("[data-dialog-open]").forEach((button) => {
+    const dialog = document.getElementById(button.dataset.dialogOpen);
+    if (dialog instanceof HTMLDialogElement) {
+      button.addEventListener("click", () => dialog.showModal());
+    }
+  });
+
   const carousel = document.querySelector(".hero-carousel");
   if (carousel) {
     const slides = carousel.querySelectorAll(".carousel-slide");

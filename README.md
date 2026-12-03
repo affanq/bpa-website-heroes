@@ -8,11 +8,11 @@ This is a **student-editable, static website foundation** for BPA event 955, Web
 - `hero-01.html` through `hero-06.html`: individual hero stories with their own Community Impact sections
 - `impact.html`: compatibility page for old links, pointing visitors to each hero's impact
 - `get-involved.html`: Get Involved page with practical ways to contribute
-- `nominate-a-hero.html`: Nominate a Hero page with a demo-only nomination form
+- `nominate-a-hero.html`: Nominate a Hero page with a nomination form that submits through Splitforms
 - `about.html`: student team, project process, and source / permission transparency
 - `css/styles.css`: design tokens, responsive layout, reusable styles
 - `css/themes.css`: permanent Rich & Modern palette, typography, and component styling
-- `js/main.js`: mobile navigation, homepage carousel, dynamic footer year, demo form behavior
+- `js/main.js`: mobile navigation, homepage carousel, dynamic footer year, nomination form submission
 - `assets/`: location for team-created images, video, icons, and other media
 - `documentation/`: brand, research, citation, AI-use, and QA templates
 
@@ -20,9 +20,9 @@ The main menu contains Home, Hero Spotlight, Get Involved, Nominate a Hero, and 
 
 To edit a hero, update both their summary card in `heroes.html` and their corresponding detail page. To add a hero, copy a detail page, give it a unique filename, and add a matching linked card to the Spotlight listing. Keep all profile content clearly marked as placeholder until the team has verified it.
 
-The six current profiles are Vijay Shah (`hero-01.html`), Mr. Rehan Ahmed (`hero-02.html`), Brinda Shah (`hero-04.html`), Ms. Shelli (`hero-05.html`), Fuad Dadabhoy, Executive Director of Ma'ruf Dallas (`hero-03.html`), and Mr. Mezbah Uddin (`hero-06.html`). Brinda's profile uses her written interview responses, portrait, and five community/event photos; confirm the response date, final wording, photo credits, and publication permissions before submission. Ms. Shelli's profile uses written responses and additional school leadership details provided by the project team; confirm her preferred public name, response date, school details, final wording, the Carl Jung quotation source, and permissions for her portrait and three photos (including her children) before submission. Fuad's profile currently uses organization details and a portrait from marufdallas.com; his interview section is pending. Confirm Ma'ruf Dallas's permission, credit the source on the Works Cited page, and replace the pending section with his approved answers. Mezbah's profile uses written interview responses and an initials placeholder; confirm his preferred public name, response date, approval of the published text, and portrait permission before submission.
+The six current profiles are Vijay Shah (`hero-01.html`), Mr. Rehan Ahmed (`hero-02.html`), Brinda Shah (`hero-04.html`), Ms. Shelli Smith (`hero-05.html`), Fuad Dadabhoy, Executive Director of Ma'ruf Dallas (`hero-03.html`), and Mr. Mezbah Uddin (`hero-06.html`). Brinda's profile uses her written interview responses, portrait, and five community/event photos; confirm the response date, final wording, photo credits, and publication permissions before submission. Ms. Shelli Smith's profile uses written responses and additional school leadership details provided by the project team; confirm her preferred public name, response date, school details, final wording, the Carl Jung quotation source, and permissions for her portrait and three photos (including her children) before submission. Fuad's profile currently uses organization details and a portrait from marufdallas.com; his interview section is pending. Confirm Ma'ruf Dallas's permission, credit the source on the Works Cited page, and replace the pending section with his approved answers. Mezbah's profile uses written interview responses and an initials placeholder; confirm his preferred public name, response date, approval of the published text, and portrait permission before submission.
 
-Visitor-facing pages omit developer instructions and publication checklists. Outstanding permissions, interview dates, and approvals are tracked in `documentation/qa-checklist.md`; their removal from the pages does not imply those checks are complete. Rehan's missing portrait is represented by initials, and Fuad's interview has a visitor-facing coming-soon notice. Source credits, interview adaptation notes, and the nomination form's demo warning remain visible.
+Visitor-facing pages omit developer instructions and publication checklists. Outstanding permissions, interview dates, and approvals are tracked in `documentation/qa-checklist.md`; their removal from the pages does not imply those checks are complete. Rehan's missing portrait is represented by initials, and Fuad's interview has a visitor-facing coming-soon notice. Source credits and interview adaptation notes remain visible.
 
 The homepage introduces the wider community-hero project. Its "Behind the impact" boxes present editorial themes from Vijay and Rehan's interviews, not quotations, profile summaries, or action advice. One shared link leads to the full Hero Spotlight listing. The carousel currently shows a Humanist Academy classroom photo and an HHRD relief photo; add Ma'ruf Dallas program photos once permission is confirmed.
 
@@ -75,5 +75,5 @@ Rich & Modern is the permanent theme: navy, teal, and copper with rounded sans-s
 5. Add original media and lightweight interactions.
 6. Run the QA checklist and rehearse the presentation.
 
-## No backend
-The nomination form is deliberately a local demonstration. It does not transmit, store, or email submissions. Do not imply that it is a functioning public submission form.
+## Nomination form
+The nomination form posts to Splitforms (`https://splitforms.com/api/submit`) using the access key in `nominate-a-hero.html`; submissions appear in the Splitforms dashboard and are emailed to the account owner. The key is visible in the page source by design, so restrict it to the site's domains in the Splitforms dashboard. Submitting requires an internet connection, so it will not work in an offline presentation. The rest of the site remains fully static with no other backend.

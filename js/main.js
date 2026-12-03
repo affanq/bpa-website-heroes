@@ -91,16 +91,50 @@ document.addEventListener("DOMContentLoaded", () => {
     updateRotation();
   }
 
-  // Demo-only form: it validates and displays a local preview; it sends nothing.
+  // Sends the nomination to Splitforms and reports progress and the result in an overlay.
   const form = document.querySelector("#nomination-form");
-  if (form) {
-    form.addEventListener("submit", (event) => {
+  const statusDialog = document.querySelector("#status-dialog");
+  if (form && statusDialog) {
+    const title = statusDialog.querySelector("#status-title");
+    const text = statusDialog.querySelector("#status-text");
+    const closeButton = statusDialog.querySelector("#status-close");
+    const submitButton = form.querySelector('button[type="submit"]');
+    const showStatus = (state, heading, body) => {
+      statusDialog.dataset.state = state;
+      title.textContent = heading;
+      text.textContent = body;
+      closeButton.hidden = state === "sending";
+    };
+    closeButton.addEventListener("click", () => statusDialog.close());
+    // The overlay cannot be dismissed with Escape while a request is in flight.
+    statusDialog.addEventListener("cancel", (event) => {
+      if (statusDialog.dataset.state === "sending") event.preventDefault();
+    });
+    statusDialog.addEventListener("close", () => {
+      if (statusDialog.dataset.state === "success") window.scrollTo({ top: 0, behavior: "smooth" });
+      else submitButton.focus();
+    });
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      const name = document.querySelector("#nominee").value.trim();
-      const message = document.querySelector("#form-message");
-      message.textContent = name
-        ? `Demo preview: nomination for ${name} is complete. No information was sent or saved.`
-        : "Please enter a name.";
+      submitButton.disabled = true;
+      showStatus("sending", "Sending your nomination…", "Please wait a moment.");
+      statusDialog.showModal();
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: new FormData(form)
+        });
+        const result = await response.json();
+        if (!response.ok || !result.success) throw new Error(result.message);
+        form.reset();
+        showStatus("success", "Thank you!", "Your nomination was sent to the project team.");
+      } catch (error) {
+        showStatus("error", "Something went wrong", "We couldn't send your nomination. Please check your connection and try again. Your answers are still in the form.");
+      } finally {
+        submitButton.disabled = false;
+        closeButton.focus();
+      }
     });
   }
 });

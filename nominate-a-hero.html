@@ -6,7 +6,7 @@
   <title>Nominate a Hero | Everyday Impact</title>
   <link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/themes.css"><script src="js/main.js" defer></script>
 </head>
-<body>
+<body class="page-nominate">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header"><div class="container nav-wrap">
     <a class="brand" href="index.html"><span class="brand-mark">EI</span><span>Everyday Impact</span></a>
@@ -21,23 +21,32 @@
       <p class="lead">Tell us about someone whose everyday actions make a meaningful difference.</p>
     </div></section>
     <section class="section section-tint"><div class="container narrow">
-      <div class="notice"><strong>Demo only:</strong> This prototype does not transmit or save nominations. Do not enter real contact details or other sensitive personal information, or treat this as a live submission service.</div>
       <h2>Share their story</h2>
       <p>Before sharing someone's story publicly, get their permission.</p>
-      <form class="nomination-form" id="nomination-form">
-        <label for="nominator-first-name">Nominator First Name</label><input id="nominator-first-name" name="nominator-first-name" type="text" autocomplete="given-name" required>
-        <label for="nominator-last-name">Nominator Last Name</label><input id="nominator-last-name" name="nominator-last-name" type="text" autocomplete="family-name" required>
-        <label for="nominator-email">Nominator Email Address</label><input id="nominator-email" name="nominator-email" type="email" autocomplete="email" required>
-        <label for="nominator-phone">Nominator Phone Number</label><input id="nominator-phone" name="nominator-phone" type="tel" autocomplete="tel" required>
+      <form class="nomination-form" id="nomination-form" action="https://splitforms.com/api/submit" method="POST">
+        <input type="hidden" name="access_key" value="03a3a1194c3e408dba4f807223b8875e">
+        <input type="hidden" name="subject" value="New Everyday Impact hero nomination">
+        <input type="hidden" name="from_name" value="Everyday Impact Nominations">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="form-row">
+          <div><label for="nominator-first-name">Nominator First Name</label><input id="nominator-first-name" name="nominator-first-name" type="text" autocomplete="given-name" required></div>
+          <div><label for="nominator-last-name">Nominator Last Name</label><input id="nominator-last-name" name="nominator-last-name" type="text" autocomplete="family-name" required></div>
+        </div>
         <label for="nominee">Name of Unsung Hero Nominee</label><input id="nominee" name="nominee" type="text" required>
-        <label for="discovery">Briefly, please tell us how you learned about your nominee.</label><textarea id="discovery" name="discovery" rows="3" required></textarea>
-        <label for="hero-actions">How is this nominee a "hero"? What actions or achievements make this person especially deserving of recognition?</label><textarea id="hero-actions" name="hero-actions" rows="5" required></textarea>
-        <label for="unsung">How is this nominee "unsung" (particularly in terms of not being appropriately honored/awarded for their achievements, rather than being unknown)?</label><textarea id="unsung" name="unsung" rows="5" required></textarea>
-        <label class="consent"><input type="checkbox" required> I have permission to share this nomination with the project team.</label>
-        <button class="button button-primary" type="submit">Preview nomination</button>
-        <p class="form-note" id="form-message" role="status" aria-live="polite">Demo only: this form does not transmit or save information.</p>
+        <label for="discovery">Briefly, please tell us how you learned about your nominee.</label><textarea id="discovery" name="discovery" rows="2" required></textarea>
+        <label for="hero-actions">How is this nominee a "hero"? What actions or achievements make this person especially deserving of recognition?</label><textarea id="hero-actions" name="hero-actions" rows="4" required></textarea>
+        <label for="unsung">How is this nominee "unsung" (particularly in terms of not being appropriately honored/awarded for their achievements, rather than being unknown)?</label><textarea id="unsung" name="unsung" rows="4" required></textarea>
+        <label class="consent"><input type="checkbox" name="permission" value="Yes" required> I have permission to share this nomination with the project team.</label>
+        <button class="button button-primary" type="submit">Submit nomination</button>
+        <p class="form-note" id="form-message">Your nomination is sent to the project team and used only to review it.</p>
       </form>
     </div></section>
+    <dialog class="status-dialog" id="status-dialog" aria-labelledby="status-title" aria-describedby="status-text" data-state="sending">
+      <div class="status-icon" aria-hidden="true"></div>
+      <h2 id="status-title">Sending your nomination…</h2>
+      <p id="status-text" role="status">Please wait a moment.</p>
+      <button class="button button-primary" id="status-close" type="button" hidden>Close</button>
+    </dialog>
   </main>
   <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-footer" href="index.html"><span class="brand-mark">EI</span><span>Everyday Impact</span></a><p>Celebrating the good among us.</p><p class="copyright">© <span data-year></span> Student-created BPA project.</p></div></footer>
 </body></html>

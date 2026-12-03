@@ -170,12 +170,32 @@ p { margin-top: 0; }
 .section-tint { background: var(--color-paper); }
 .interview-qa article + article { margin-top: 30px; }
 .interview-qa blockquote { margin: 0; color: var(--color-muted); }
-.nomination-form { display: grid; gap: 10px; margin-top: 28px; }
-.nomination-form label { margin-top: 10px; font-weight: 800; }
-.nomination-form input[type="text"], .nomination-form input[type="email"], .nomination-form input[type="tel"], .nomination-form textarea { width: 100%; padding: 13px 14px; border: 1px solid #aebbb4; border-radius: 9px; background: white; color: var(--color-ink); font: inherit; }
+.nomination-form { display: grid; gap: 6px; margin-top: 18px; }
+.nomination-form label { display: block; margin: 8px 0 4px; font-size: .95rem; font-weight: 600; line-height: 1.4; }
+.nomination-form .form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.nomination-form input[type="text"], .nomination-form input[type="email"], .nomination-form input[type="tel"], .nomination-form textarea { width: 100%; padding: 10px 12px; border: 1px solid #aebbb4; border-radius: 9px; background: white; color: var(--color-ink); font: inherit; }
 .nomination-form input:focus, .nomination-form textarea:focus { outline: 3px solid rgba(231,164,91,.45); border-color: var(--color-primary); }
-.nomination-form .consent { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
+.nomination-form .consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 10px; font-weight: 400; }
 .nomination-form .consent input { margin-top: 7px; }
+.page-nominate .page-hero { padding: 34px 0 28px; }
+.page-nominate .page-hero h1 { margin-bottom: 10px; font-size: clamp(2.2rem, 4vw, 3rem); }
+.page-nominate .section { padding-top: 0px; padding-bottom: 26px; }
+.page-nominate .section h2 { margin-bottom: 8px; font-size: clamp(1.6rem, 3vw, 2rem); }
+.page-nominate .section p { margin-top: 0; }
+.status-dialog { width: min(440px, calc(100% - 32px)); padding: 34px 28px 28px; border: 2px solid var(--color-line); border-radius: var(--radius-card); background: var(--color-white); color: var(--color-ink); text-align: center; box-shadow: 0 24px 60px rgba(16, 43, 59, .35); }
+.status-dialog::backdrop { background: rgba(16, 43, 59, .68); }
+.status-dialog .button[hidden] { display: none; }
+.status-dialog h2 { margin: 16px 0 8px; font-size: clamp(1.5rem, 4vw, 1.9rem); }
+.status-dialog p { margin: 0 0 20px; color: var(--color-muted); }
+.status-dialog .button { margin-top: 4px; font: inherit; font-weight: 800; cursor: pointer; }
+.status-icon { display: grid; place-items: center; width: 64px; height: 64px; margin: 0 auto; border-radius: 50%; font-size: 2rem; font-weight: 800; line-height: 1; color: var(--color-white); }
+.status-dialog[data-state="sending"] .status-icon { border: 6px solid var(--color-line); border-top-color: var(--color-primary); background: transparent; animation: status-spin .9s linear infinite; }
+.status-dialog[data-state="success"] .status-icon { background: var(--color-primary); }
+.status-dialog[data-state="success"] .status-icon::before { content: "\2713"; }
+.status-dialog[data-state="error"] .status-icon { background: var(--color-terra); }
+.status-dialog[data-state="error"] .status-icon::before { content: "!"; }
+@keyframes status-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .status-dialog[data-state="sending"] .status-icon { animation-duration: 3s; } }
 .form-note, .source-note { color: var(--color-muted); font-size: .86rem; }
 .profile-compact .page-hero { padding: 32px 0; }
 .profile-compact .page-hero h1 { margin-bottom: 14px; font-size: clamp(2.3rem, 4vw, 3.25rem); }
@@ -221,6 +241,7 @@ p { margin-top: 0; }
 @media (max-width: 520px) {
   .team-grid { grid-template-columns: 1fr; }
   .community-gallery { grid-template-columns: 1fr; }
+  .nomination-form .form-row { grid-template-columns: 1fr; gap: 6px; }
   .section-heading { margin-bottom: 22px; }
   .transparency-panel { padding: 24px; }
   .dialog-heading { padding: 22px 20px 16px; }

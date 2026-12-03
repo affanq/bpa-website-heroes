@@ -7,6 +7,10 @@ Record every external source used for facts, quotations, photographs, illustrati
 | Example: photograph | [Creator] | [Description] | [URL] | [Date] | [License / permission] | [Page] |
 | Photograph | Ma'ruf Dallas | Portrait of Fuad Dadabhoy, Executive Director (team page) | https://marufdallas.com/about/ | 2026-11-29 | Permission from Ma'ruf Dallas NOT yet confirmed | hero-03.html, heroes.html |
 | Text and statistics | Ma'ruf Dallas | Program descriptions, bio, and 2022 figures (12,235 individuals assisted, 22 graduates, 16 cars donated) | https://marufdallas.com/ and https://marufdallas.com/about/ | 2026-11-29 | Permission from Ma'ruf Dallas NOT yet confirmed; paraphrased | hero-03.html, heroes.html |
+| Interview | Vijay Shah | Interview with the project team | Conducted by the project team | Interview date to be confirmed | Confirm approval before publication | hero-01.html |
+| Interview responses | Rehan Ahmed | Submitted interview responses | Provided directly to the project team | Date to be confirmed | Confirm approval of adapted wording | hero-02.html |
+| Photographs | Photographers to be confirmed | Vijay Shah portrait; Humanist Academy classroom photo; HHRD relief-work photo | Provided to the project team | Date to be confirmed | Confirm credits and permissions | VijayShah.jpeg, KidsTeachThemselves.jpeg, TentRelief.jpeg |
+| Form service | Splitforms | Form submission service for nominate-a-hero.html | https://splitforms.com | 2026-12-03 | Standard service terms | nominate-a-hero.html |
 | Interview responses | Brinda Shah | Written responses to the student interview questions | Provided directly to the project team | Date received to be confirmed | Confirm approval of edited responses before publication | hero-04.html |
 | Portrait | Photographer to be confirmed | Portrait of Brinda Shah | Shared directly with the project team | 2026-11-30 | Confirm photographer credit and publication permission | assets/images/BrindaShahPortrait.jpeg; hero-04.html, heroes.html |
 | Event photographs | Original photographers to be confirmed | Five community and author-event photos shared for Brinda Shah's profile; community-meeting collage cropped to exclude a completed speaker form | Shared directly with the project team | 2026-11-30 | Confirm publication permission and releases for identifiable attendees | assets/images/BrindaAtBookDisplay.jpeg, BrindaAtBookBanEvent.jpeg, CommunityBookDisplay.jpeg, BrindaAtCommunityMeeting.jpeg, BrindaAtHalfPriceBooks.jpeg; hero-04.html, heroes.html |
@@ -14,7 +18,7 @@ Record every external source used for facts, quotations, photographs, illustrati
 | Interview responses | Mezbah Uddin | Written responses to the student interview questions | Provided directly to the project team | Response date to be confirmed | Confirm preferred public name and approval of published responses before publication | hero-06.html |
 | Portrait and photographs | Ms. Shelli Smith (photographers to be confirmed) | Portrait (cropped from a circular profile image), family photo, Prague travel photo, and photo of her two children in hairnets | Shared directly with the project team | 2026-12-03 | Confirm photographer credits, publication permission, and Ms. Shelli Smith's consent for her children's photos | assets/images/MsShelliPortrait.jpeg, MsShelliFamily.jpeg, MsShelliInPrague.jpeg, ChildrenInHairnetsAtEvent.jpeg; hero-05.html, heroes.html |
 | School leadership and volunteering details | Ms. Shelli Smith | Parents' committee leadership and regular school-event volunteering | Provided directly by the project team | 2026-11-30 | Confirm details with Ms. Shelli Smith before publication | hero-05.html, heroes.html |
-| Quotation | Carl Jung (attribution in Ms. Shelli Smith's response) | "Who looks outside, dreams; who looks inside, awakes." | Original source and translation to be verified | To be confirmed | Verify attribution and source before submission | hero-05.html |
+| Quotation | Carl Jung | Letter to Fanny Bowditch, 22 Oct. 1916 ("Who looks outside, dreams; who looks inside, awakes.") | Quoted in Wikiquote, https://en.wikiquote.org/wiki/Carl_Jung | 2026-12-03 | Secondary source; verify against the published letters if possible | hero-05.html |
 
 Also cite:
 - Sources of research and statistics.
@@ -23,3 +27,5 @@ Also cite:
 - Team-created material if the event's Works Cited instructions require it.
 
 Do not assume that content found online is free to reuse.
+
+Citation style: MLA (per the BPA Style & Reference Manual, `documentation/Style-reference-manual.pdf`, which requires MLA for reports and an alphabetized Works Cited).

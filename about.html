@@ -100,12 +100,12 @@
       <div class="transparency-panel">
         <p class="eyebrow">Sources &amp; transparency</p>
         <h2>Good stories deserve careful sourcing.</h2>
-        <p>Research, media credits, and permission status are tracked in our working source log. We ask permission before publishing identifiable photos or interview material, and we don't treat an image being online as permission to reuse it.</p>
-        <p>We used AI as a tutor and reviewer while we learned and built this site, document that use, and verify factual claims ourselves. Our internal QA checklist tracks items that still need confirmation; a published page does not mean every permission or approval is complete.</p>
+        <p>Citations, media credits, and permission status are tracked in our working source log. We ask permission before publishing identifiable photos or interview material, and we don't treat an image being online as permission to reuse it.</p>
+        <p>We used AI as a tutor and reviewer while we learned and built this site, document that use, and verify factual claims ourselves. Release forms are collected for people and photos we feature; a published page does not mean every permission or approval is complete.</p>
         <div class="button-row">
-          <button class="text-link dialog-trigger" type="button" data-dialog-open="sources-dialog" aria-haspopup="dialog" aria-controls="sources-dialog">View sources &amp; permissions <span aria-hidden="true">→</span></button>
-          <button class="text-link dialog-trigger" type="button" data-dialog-open="ai-dialog" aria-haspopup="dialog" aria-controls="ai-dialog">View AI use notes <span aria-hidden="true">→</span></button>
-          <button class="text-link dialog-trigger" type="button" data-dialog-open="qa-dialog" aria-haspopup="dialog" aria-controls="qa-dialog">View QA &amp; requirement checks <span aria-hidden="true">→</span></button>
+          <button class="text-link dialog-trigger" type="button" data-dialog-open="sources-dialog" aria-haspopup="dialog" aria-controls="sources-dialog">Citations and References <span aria-hidden="true">→</span></button>
+          <button class="text-link dialog-trigger" type="button" data-dialog-open="ai-dialog" aria-haspopup="dialog" aria-controls="ai-dialog">AI Usage Notes <span aria-hidden="true">→</span></button>
+          <button class="text-link dialog-trigger" type="button" data-dialog-open="release-dialog" aria-haspopup="dialog" aria-controls="release-dialog">BPA Release Forms <span aria-hidden="true">→</span></button>
         </div>
       </div>
     </section>
@@ -113,29 +113,42 @@
     <dialog class="info-dialog" id="sources-dialog" aria-labelledby="sources-dialog-title">
       <div class="dialog-heading">
         <div>
-          <p class="eyebrow">Sources &amp; permissions</p>
-          <h2 id="sources-dialog-title">What we've cited so far</h2>
+          <p class="eyebrow">Citations and References</p>
+          <h2 id="sources-dialog-title">Works Cited</h2>
         </div>
         <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
       </div>
-      <div class="dialog-content">
-        <p>Our current working source log records these items. Permission status is included because a public source is not automatically permission to reuse its content or images.</p>
-        <ul>
-          <li><strong>Brinda Shah's written interview responses:</strong> provided directly to the project team. Confirm the response date and approval of the edited text before publication.</li>
-          <li><strong>Brinda Shah's portrait:</strong> shared with the project team for her profile and Hero Spotlight; photographer credit and publication permission are being confirmed.</li>
-          <li><strong>Brinda Shah's event photos:</strong> shared by the project team. Photographer credits and publication permissions are being confirmed; the community-meeting collage was cropped to exclude a completed speaker form.</li>
-          <li><strong>Ms. Shelli Smith's written responses and school leadership details:</strong> responses provided in "My Story.docx"; additional school details provided by the project team. Confirm her preferred public name, response date, school details, and approval of the edited text before publication.</li>
-          <li><strong>Ms. Shelli Smith's portrait and photos:</strong> shared with the project team for her profile and Hero Spotlight; photographer credits and publication permissions, including for her children, are being confirmed.</li>
-          <li><strong>Mezbah Uddin's written interview responses:</strong> provided directly to the project team. Confirm his preferred public name, response date, and approval of the published text before publication.</li>
+            <div class="dialog-content">
+        <ul class="works-cited">
+          <li><span class="cite-label">Profile 01 · Vijay Shah</span>
+            <div class="cite">Shah, Vijay. Personal interview and written questionnaire responses. Portrait and classroom photograph from The Humanist Academy provided by Shah.</div>
+          </li>
+          <li><span class="cite-label">Profile 02 · Rehan Ahmed</span>
+            <div class="cite">Ahmed, Rehan. Personal interview and written questionnaire responses.</div>
+            <div class="cite">HHRD. Photograph of relief workers setting up a blue tent. HHRD website.</div>
+          </li>
+          <li><span class="cite-label">Profile 03 · Brinda Shah</span>
+            <div class="cite">Shah, Brinda. Personal interview and written questionnaire responses. Portrait and five community and author-event photographs provided by Shah.</div>
+          </li>
+          <li><span class="cite-label">Profile 04 · Shelli Smith</span>
+            <div class="cite">Smith, Shelli. Personal interview and written questionnaire responses ("My Story"). Portrait and family, travel, and children's event photographs provided by Smith.</div>
+            <div class="cite">Jung, Carl. Letter to Fanny Bowditch. 22 Oct. 1916. Quoted in "Carl Jung." <em>Wikiquote</em>, en.wikiquote.org/wiki/Carl_Jung. Accessed 3 Dec. 2026.</div>
+          </li>
+          <li><span class="cite-label">Profile 06 · Mezbah Uddin</span>
+            <div class="cite">Uddin, Mezbah. Personal interview and written questionnaire responses.</div>
+          </li>
+          <li><span class="cite-label">Nominate a Hero page</span>
+            <div class="cite">Splitforms. Form submission service for the Nominate a Hero page. splitforms.com. Accessed 3 Dec. 2026.</div>
+          </li>
         </ul>
-        <p>We are still checking source details and permissions for other interview content and images. Those checks must be completed before final submission.</p>
+        <p>Photographs of Vijay Shah's classroom and the HHRD relief work are also used on the Home page. Site code, layout, and styling were built by the team in HTML, CSS, and JavaScript, using system fonts and no third-party libraries or templates. Permissions are described under BPA Release Forms, and AI assistance under AI Usage Notes.</p>
       </div>
     </dialog>
 
     <dialog class="info-dialog" id="ai-dialog" aria-labelledby="ai-dialog-title">
       <div class="dialog-heading">
         <div>
-          <p class="eyebrow">AI use</p>
+          <p class="eyebrow">AI Usage Notes</p>
           <h2 id="ai-dialog-title">How we document AI assistance</h2>
         </div>
         <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
@@ -155,24 +168,17 @@
       </div>
     </dialog>
 
-    <dialog class="info-dialog" id="qa-dialog" aria-labelledby="qa-dialog-title">
+    <dialog class="info-dialog" id="release-dialog" aria-labelledby="release-dialog-title">
       <div class="dialog-heading">
         <div>
-          <p class="eyebrow">Quality &amp; requirements</p>
-          <h2 id="qa-dialog-title">Checks still in progress</h2>
+          <p class="eyebrow">BPA Release Forms</p>
+          <h2 id="release-dialog-title">Permission to feature people and photos</h2>
         </div>
         <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
       </div>
       <div class="dialog-content">
-        <p>We track event requirements, content verification, accessibility, responsive behavior, working links, and offline testing. These publication checks are still outstanding:</p>
-        <ul>
-          <li><strong>Vijay Shah:</strong> confirm portrait and classroom-photo permissions, releases for identifiable students where needed, and interview date.</li>
-          <li><strong>Rehan Ahmed:</strong> obtain an approved portrait; confirm the relief-photo permission, interview date, and approval of adapted interview wording.</li>
-          <li><strong>Brinda Shah:</strong> confirm portrait and event-photo credits, publication permissions and any needed attendee releases, response date, and approval of the edited interview text.</li>
-          <li><strong>Ms. Shelli Smith:</strong> confirm preferred public name, response date, approval of edited responses, source of the Carl Jung quotation, and portrait and photo permissions.</li>
-          <li><strong>Mezbah Uddin:</strong> confirm preferred public name, response date, approval of published responses, and portrait permission.</li>
-        </ul>
-        <p>We will verify the current BPA event rules and complete the remaining checks before submission. This page is a progress summary, not a claim that every requirement has already been met.</p>
+        <p>We ask permission before publishing identifiable photos or interview material. BPA release forms for the heroes and any identifiable people in our photos are being collected and will be listed here once they are complete.</p>
+        <p>A photo being online or shared with us is not treated as permission to publish it.</p>
       </div>
     </dialog>
   </main>

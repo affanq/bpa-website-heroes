@@ -32,7 +32,7 @@ These checks were moved out of the visitor-facing pages; removing the notices do
 - [ ] Confirm photographer credit and publication permission for Brinda Shah's portrait.
 - [ ] Confirm Ms. Shelli Smith's preferred public name, response date, and approval of the edited interview text.
 - [ ] Confirm Ms. Shelli Smith's parents' committee leadership and school-event volunteering details.
-- [ ] Verify the source and translation of the Carl Jung quotation in Ms. Shelli Smith's response.
+- [ ] Carl Jung quotation traced via Wikiquote to a 22 Oct. 1916 letter to Fanny Bowditch; verify against the published letters (translation) if possible.
 - [ ] Confirm permission to publish Ms. Shelli Smith's portrait and her family, Prague, and hairnet-event photos, including her children's photos (confirm Ms. Shelli Smith's consent as their parent); confirm what event the hairnet photo shows.
 - [ ] (On hold: Fuad's page is unlinked) Confirm Ma'ruf Dallas's permission for Fuad Dadabhoy's portrait and organization details.
 - [ ] (On hold: Fuad's page is unlinked) Complete Fuad Dadabhoy's interview, confirm its date, and replace the coming-soon section with approved answers.

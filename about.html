@@ -101,7 +101,7 @@
         <p class="eyebrow">Sources &amp; transparency</p>
         <h2>Good stories deserve careful sourcing.</h2>
         <p>Citations, media credits, and permission status are tracked in our working source log. We ask permission before publishing identifiable photos or interview material, and we don't treat an image being online as permission to reuse it.</p>
-        <p>We used AI as a tutor and reviewer while we learned and built this site, document that use, and verify factual claims ourselves. Release forms are collected for people and photos we feature; a published page does not mean every permission or approval is complete.</p>
+        <p>We used AI as a tutor, reviewer, and building assistant while we learned and built this site, document that use, and verify factual claims ourselves. Release forms are collected for people and photos we feature; a published page does not mean every permission or approval is complete.</p>
         <div class="button-row">
           <button class="text-link dialog-trigger" type="button" data-dialog-open="sources-dialog" aria-haspopup="dialog" aria-controls="sources-dialog">Citations and References <span aria-hidden="true">→</span></button>
           <button class="text-link dialog-trigger" type="button" data-dialog-open="ai-dialog" aria-haspopup="dialog" aria-controls="ai-dialog">AI Usage Notes <span aria-hidden="true">→</span></button>
@@ -140,6 +140,12 @@
           <li><span class="cite-label">Nominate a Hero page</span>
             <div class="cite">Splitforms. Form submission service for the Nominate a Hero page. splitforms.com. Accessed 3 Dec. 2026.</div>
           </li>
+          <li><span class="cite-label">AI assistance (all pages)</span>
+            <div class="cite">"Explain terms, suggest interview questions, and plan testing" prompt. <em>ChatGPT</em>, version [to be added], OpenAI, [date], chatgpt.com.</div>
+            <div class="cite">"Turn hero interview responses into a profile page" prompt. <em>GitHub Copilot</em>, Copilot Fusion (model auto-selected), GitHub, [date], github.com/features/copilot.</div>
+            <div class="cite">"Build the Splitforms nomination form and submission status overlay" prompt. <em>GitHub Copilot</em>, Copilot Fusion (model auto-selected), GitHub, [date], github.com/features/copilot.</div>
+            <div class="cite">"Find the source of a quotation attributed to Carl Jung" prompt. <em>GitHub Copilot</em>, Copilot Fusion (model auto-selected), GitHub, [date], github.com/features/copilot.</div>
+          </li>
         </ul>
         <p>Photographs of Vijay Shah's classroom and the HHRD relief work are also used on the Home page. Site code, layout, and styling were built by the team in HTML, CSS, and JavaScript, using system fonts and no third-party libraries or templates. Permissions are described under BPA Release Forms, and AI assistance under AI Usage Notes.</p>
       </div>
@@ -153,18 +159,57 @@
         </div>
         <form method="dialog"><button class="dialog-close" type="submit">Close</button></form>
       </div>
-      <div class="dialog-content">
-        <p>We used AI as a learning and review tool, not as a substitute for our own work. Every use is recorded in a working log with the student, tool, task, what we asked, whether we used the output, and how we verified or changed it.</p>
+            <div class="dialog-content">
+        <p>We used AI as a learning and review tool and as a building assistant. Every use is recorded in a working log with the student, tool, task, what we asked, whether we used the output, and how we verified or changed it.</p>
+        <p><strong>Tools:</strong> ChatGPT (research and learning) and GitHub Copilot (building the site and drafting content).</p>
         <p>Examples of how we used AI:</p>
         <ul>
-          <li><strong>Planning:</strong> explaining sitemaps and wireframes, and giving feedback on our page list and checklist, while we made the decisions.</li>
-          <li><strong>Research:</strong> suggesting interview questions and explaining unfamiliar terms, which we rewrote, checked against reliable sources, and cited.</li>
-          <li><strong>Content cleanup:</strong> flagging grammar, unclear sentences, and reading level, and suggesting alt text that we edited to match each photo.</li>
-          <li><strong>Design and branding:</strong> explaining color contrast, hierarchy, and font pairing, which we tested with our own mockups.</li>
-          <li><strong>Learning to code:</strong> explaining semantic HTML, CSS Grid and Flexbox, and how our carousel script works, and helping us debug. We traced the code ourselves and can explain it.</li>
-          <li><strong>Testing and publishing:</strong> explaining accessibility requirements, validator errors, and GitHub Pages, which we confirmed with real tests and official documentation.</li>
+          <li><strong>Planning and research:</strong> explaining sitemaps, suggesting interview questions, and explaining unfamiliar terms, which we checked against reliable sources.</li>
+          <li><strong>Content:</strong> drafting hero profile pages from the interview responses and flagging grammar and unclear sentences. We reviewed and revised the pages.</li>
+          <li><strong>Design and code:</strong> explaining layout and color contrast, and helping build and debug pages, the carousel, and the nomination form. We tested the results in a browser.</li>
+          <li><strong>Testing and publishing:</strong> explaining accessibility requirements, validator errors, and GitHub Pages.</li>
         </ul>
-        <p>We did not use AI to invent facts, quotes, or statistics, and we did not upload interview content to AI tools. Students remain responsible for the research, design decisions, writing, and final code. All AI use is documented according to the current BPA policy and submission requirements.</p>
+        <p>We did not use AI to invent facts, quotes, or statistics; the facts on this site come from the interviews and the cited sources. The heroes' written responses were shared with GitHub Copilot to help draft their profile pages. All AI use is documented according to the current BPA policy and submission requirements.</p>
+        <details class="ai-log">
+          <summary>View the AI usage log (29 entries)</summary>
+          <p class="ai-log-note">Draft: student and tool assignments for each entry are being finalized.</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Student / tool</th><th>Task</th><th>What we asked</th><th>Output used?</th><th>How we verified or changed it</th></tr></thead>
+              <tbody>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Planning</td><td>Asked what a sitemap and wireframe are</td><td>Explanation only</td><td>Drew our own sitemap on paper</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Planning</td><td>Asked for feedback on our page list (Home, Heroes, Impact, Get Involved, Nominate)</td><td>Partly: one idea</td><td>Team discussed and decided together</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Planning</td><td>Asked to turn our task list into a two-week checklist</td><td>Partly</td><td>Edited dates and assigned roles ourselves</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Research</td><td>Asked for sample interview questions about community service</td><td>Partly: picked 5</td><td>Rewrote the questions in our own words</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Research</td><td>Asked to explain unfamiliar terms from interviews</td><td>Explanation only</td><td>Checked each term in a reliable source and cited it</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Research</td><td>Asked where to find credible statistics</td><td>Search ideas only</td><td>Found sources ourselves, verified numbers, added to works cited</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Content cleanup</td><td>Asked for grammar and spelling checks on hero bios</td><td>Partly</td><td>Rejected changes that altered meaning; re-read against interview notes</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Content cleanup</td><td>Asked which sentences were too long or unclear</td><td>Feedback only</td><td>Rewrote the sentences ourselves</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Content cleanup</td><td>Asked for a reading-level check</td><td>Feedback only</td><td>Simplified paragraphs by hand</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Content cleanup</td><td>Asked for alt text wording suggestions</td><td>Partly</td><td>Edited to describe what is actually in each photo</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Design and branding</td><td>Asked why some color pairs are hard to read (contrast)</td><td>Explanation only</td><td>Confirmed our palette with a contrast checker</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Design and branding</td><td>Asked for font pairing options</td><td>Ideas only</td><td>Chose fonts based on our mockups</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Design and branding</td><td>Asked to explain hierarchy, spacing, and layout</td><td>Explanation only</td><td>Applied the ideas in our own design</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Design and branding</td><td>Asked for tagline brainstorming ideas</td><td>Starting point only</td><td>Wrote the final version ourselves</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>HTML/CSS/JS learning</td><td>Asked what semantic HTML is (header, nav, main, section, footer)</td><td>Explanation only</td><td>Rewrote our pages using those tags</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>HTML/CSS/JS learning</td><td>Asked how CSS Grid, Flexbox, and media queries differ</td><td>Explanation and small examples</td><td>Tested small examples ourselves first</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>HTML/CSS/JS learning</td><td>Asked what CSS variables and styles.css do</td><td>Explanation only</td><td>Changed values to see the effect</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>HTML/CSS/JS learning</td><td>Asked how the homepage carousel works</td><td>Explanation and code help</td><td>Traced the code line by line; can explain it</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>HTML/CSS/JS learning</td><td>Asked why carousel dots did not match slides</td><td>Debugging help</td><td>Found the bug, fixed it, and tested it</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Accessibility and testing</td><td>Asked what WCAG requires (alt text, keyboard navigation, focus)</td><td>Explanation only</td><td>Tested with Tab key and a screen reader</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Accessibility and testing</td><td>Asked for a testing checklist</td><td>Partly</td><td>Tested on phone, tablet, desktop; logged bugs</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Accessibility and testing</td><td>Asked to explain W3C validator errors</td><td>Explanation only</td><td>Fixed the code and re-ran the validator</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Hosting</td><td>Asked what GitHub Pages is and how Git commits work</td><td>Explanation only</td><td>Followed official docs to publish; tested the live link</td></tr>
+            <tr><td>To be assigned<br>To be confirmed</td><td>Presentation</td><td>Asked to proofread presentation script</td><td>Partly</td><td>Practiced the delivery ourselves</td></tr>
+            <tr><td>To be assigned<br>GitHub Copilot</td><td>Content and profiles</td><td>Gave interview responses and asked for hero profile pages (Q&amp;A, impact section, quote band)</td><td>Yes, then revised</td><td>Reviewed against the interview responses; revised after team feedback; approvals still being confirmed</td></tr>
+            <tr><td>To be assigned<br>GitHub Copilot</td><td>Site building</td><td>Asked for page edits, the Splitforms nomination form, and the submission status overlay</td><td>Yes, then revised</td><td>Tested in a browser; team reviewed the pages and requested changes</td></tr>
+            <tr><td>To be assigned<br>GitHub Copilot</td><td>Photos</td><td>Asked to crop, rename, and place hero photos</td><td>Yes</td><td>Team checked each photo and supplied the facts for captions</td></tr>
+            <tr><td>To be assigned<br>GitHub Copilot</td><td>Research</td><td>Asked where a quotation attributed to Carl Jung came from</td><td>Search lead only</td><td>Traced to a Wikiquote citation; still to be checked against the published letters</td></tr>
+            <tr><td>To be assigned<br>GitHub Copilot</td><td>Documentation</td><td>Asked to update the README, QA checklist, and works-cited records</td><td>Yes, then revised</td><td>Team reviewed the wording</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
       </div>
     </dialog>
 

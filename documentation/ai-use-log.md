@@ -28,8 +28,26 @@ The event document identifies AI Policy Level 2 as permitted. Confirm the curren
 | [date] | [student] | [tool] | Accessibility and testing | Asked to explain W3C validator errors | Explanation only | Fixed the code and re-ran the validator |
 | [date] | [student] | [tool] | Hosting | Asked what GitHub Pages is and how Git commits work | Explanation only | Followed official docs to publish; tested the live link |
 | [date] | [student] | [tool] | Presentation | Asked to proofread presentation script | Partly | Practiced the delivery ourselves |
+| [date] | [student] | GitHub Copilot | Content and profiles | Gave interview responses and asked for hero profile pages (Q&A, impact section, quote band) | Yes, then revised | Reviewed against the interview responses; revised after team feedback; approvals still being confirmed |
+| [date] | [student] | GitHub Copilot | Site building | Asked for page edits, the Splitforms nomination form, and the submission status overlay | Yes, then revised | Tested in a browser; team reviewed the pages and requested changes |
+| [date] | [student] | GitHub Copilot | Photos | Asked to crop, rename, and place hero photos | Yes | Team checked each photo and supplied the facts for captions |
+| [date] | [student] | GitHub Copilot | Research | Asked where a quotation attributed to Carl Jung came from | Search lead only | Traced to a Wikiquote citation; still to be checked against the published letters |
+| [date] | [student] | GitHub Copilot | Documentation | Asked to update the README, QA checklist, and works-cited records | Yes, then revised | Team reviewed the wording |
 
-Rows are drafts: fill in the date, student, and tool, and delete any row that did not actually happen. AI was not used to invent facts, quotes, or statistics, and interview content was not uploaded to AI tools.
+Rows are drafts: fill in the date, student, and tool, and delete any row that did not actually happen. Tools used: ChatGPT (research and learning) and GitHub Copilot (site building and content drafting). Interview responses were shared with GitHub Copilot to draft the hero profile pages. AI was not used to invent facts, quotes, or statistics; every fact comes from the interviews or cited sources. The About page shows this table with "To be assigned" in place of the placeholders until they are filled in.
+
+## MLA citations for AI use (BPA AI Usage & Citation Policy, section 7)
+Format: "Prompt description" prompt. Tool, Version, Developer, Date, URL. Add these to the Works Cited (website and any submitted copy) once dates and versions are filled in. Copilot picks its model automatically, so the version is recorded as "Copilot Fusion".
+
+- "Turn hero interview responses into a profile page" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
+- "Build the Splitforms nomination form and submission status overlay" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
+- "Crop, rename, and place hero photos" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
+- "Find the source of a quotation attributed to Carl Jung" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
+- "Update the README, QA checklist, and works-cited records" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
+- ChatGPT entries: one per prompt, e.g. "Explain what a sitemap and wireframe are" prompt. ChatGPT, [version], OpenAI, [date], chatgpt.com. List each ChatGPT row from the table above that actually happened.
+
+## Required PDF form
+`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`), pre-filled with the event, Level 2, "Yes", the tools, and the purposes. Still to complete by hand: team name, chapter/state, division, ChatGPT version and dates, exact Copilot dates, and each member's signature and date.
 
 ## Team principles
 - Students own the research, design decisions, content, and final implementation.
@@ -37,4 +55,4 @@ Rows are drafts: fill in the date, student, and tool, and delete any row that di
 - Verify every factual claim independently.
 - Review and understand generated code before using it.
 - Record AI-generated or AI-assisted text, images, code, and design elements as required by BPA policy.
-- Do not upload private personal information or interview recordings to AI tools without appropriate permission.
+- Do not upload private personal information or interview recordings to AI tools without appropriate permission. (Heroes' written responses were shared with GitHub Copilot; confirm this is covered by their release forms.)

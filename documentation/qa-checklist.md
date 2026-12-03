@@ -34,8 +34,8 @@ These checks were moved out of the visitor-facing pages; removing the notices do
 - [ ] Confirm Ms. Shelli Smith's parents' committee leadership and school-event volunteering details.
 - [ ] Verify the source and translation of the Carl Jung quotation in Ms. Shelli Smith's response.
 - [ ] Confirm permission to publish Ms. Shelli Smith's portrait and her family, Prague, and hairnet-event photos, including her children's photos (confirm Ms. Shelli Smith's consent as their parent); confirm what event the hairnet photo shows.
-- [ ] Confirm Ma'ruf Dallas's permission for Fuad Dadabhoy's portrait and organization details.
-- [ ] Complete Fuad Dadabhoy's interview, confirm its date, and replace the coming-soon section with approved answers.
+- [ ] (On hold: Fuad's page is unlinked) Confirm Ma'ruf Dallas's permission for Fuad Dadabhoy's portrait and organization details.
+- [ ] (On hold: Fuad's page is unlinked) Complete Fuad Dadabhoy's interview, confirm its date, and replace the coming-soon section with approved answers.
 - [ ] Confirm Mr. Mezbah Uddin's preferred public name, response date, and approval of the published interview text.
 - [ ] Obtain an approved portrait of Mr. Mezbah Uddin and confirm permission to publish it.
 - [ ] Send one real test nomination through Splitforms and confirm it arrives; restrict the access key to the published domain in the Splitforms dashboard.

@@ -29,3 +29,8 @@ Also cite:
 Do not assume that content found online is free to reuse.
 
 Citation style: MLA (per the BPA Style & Reference Manual, `documentation/Style-reference-manual.pdf`, which requires MLA for reports and an alphabetized Works Cited).
+
+## Submission PDF
+`works-cited.html` is the source for `works-cited.pdf`, formatted per the Style & Reference Manual (12 pt Times New Roman, double spaced, 1" margins, alphabetized, team ID and page number at top right). Fill in `[Team ID]`, `[date]`, `[version]`, `[website address]`, and the HHRD website address, then regenerate:
+`"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --print-to-pdf=works-cited.pdf "file://$PWD/works-cited.html"`
+The final submission is one combined PDF named `WDT-TeamID.pdf`: website URL, Works Cited, signed BPA Release Form(s), AI Usage and Documentation Form.

@@ -98,6 +98,7 @@ p { margin-top: 0; }
 .community-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .community-gallery figure { overflow: hidden; margin: 0; border: 2px solid var(--color-line); border-radius: var(--radius-card); background: var(--color-white); box-shadow: var(--shadow-soft); }
 .community-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.community-gallery-portrait img { aspect-ratio: 3 / 4; }
 .community-gallery figcaption { padding: 14px 16px; color: var(--color-muted); font-size: .9rem; }
 .profile-link { display: block; height: 100%; text-decoration: none; }
 .profile-link:hover .text-link { text-decoration: underline; }

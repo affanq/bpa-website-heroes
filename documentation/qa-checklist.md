@@ -36,6 +36,8 @@ These checks were moved out of the visitor-facing pages; removing the notices do
 - [ ] Obtain an approved portrait of Ms. Shelli and confirm permission to publish it.
 - [ ] Confirm Ma'ruf Dallas's permission for Fuad Dadabhoy's portrait and organization details.
 - [ ] Complete Fuad Dadabhoy's interview, confirm its date, and replace the coming-soon section with approved answers.
+- [ ] Confirm Mr. Mezbah Uddin's preferred public name, response date, and approval of the published interview text.
+- [ ] Obtain an approved portrait of Mr. Mezbah Uddin and confirm permission to publish it.
 - [ ] Keep sources and image permissions up to date in the Works Cited documentation.
 
 ## Design and usability

@@ -163,6 +163,7 @@ p { margin-top: 0; }
 .impact-summary .section-heading h2 { margin-bottom: 10px; font-size: clamp(1.65rem, 2.5vw, 2rem); }
 .impact-summary .section-heading p { max-width: 720px; margin-bottom: 0; }
 .impact-summary .impact-grid { gap: 16px; }
+.impact-summary .community-gallery { margin-top: 32px; }
 .impact-summary .impact-card { padding: 22px; }
 .impact-summary .impact-card p { margin-bottom: 0; }
 .step-number { display: inline-block; margin-bottom: 24px; color: var(--color-terra); font-family: var(--font-heading); font-size: 2.6rem; }

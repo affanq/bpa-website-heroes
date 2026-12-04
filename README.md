@@ -11,7 +11,6 @@ This is a **student-editable, static website foundation** for BPA event 955, Web
 - `nominate-a-hero.html`: Nominate a Hero page with a nomination form that submits through Splitforms
 - `about.html`: student team, project process, and source / permission transparency
 - `css/styles.css`: design tokens, responsive layout, reusable styles
-- `css/themes.css`: permanent Rich & Modern palette, typography, and component styling
 - `js/main.js`: mobile navigation, homepage carousel, dynamic footer year, nomination form submission
 - `assets/`: location for team-created images, video, icons, and other media
 - `documentation/`: brand, research, citation, AI-use, and QA templates
@@ -40,7 +39,7 @@ This starter uses **plain HTML, CSS, and JavaScript with no external libraries o
 1. Extract the ZIP.
 2. Open the folder in Replit or Visual Studio Code.
 3. Open `index.html` in a browser to preview it. For local development, a simple static server or Replit preview is also fine.
-4. Edit layout variables in `css/styles.css` and palette and typography variables in `css/themes.css` to establish the team's final visual identity.
+4. Edit layout variables in `css/styles.css` to establish the team's final visual identity.
 5. Replace all bracketed placeholders and sample text with verified team research and original content.
 
 ## Homepage carousel photos
@@ -55,7 +54,7 @@ To add photos, save your three approved images in `assets/`. In each `.carousel-
 Use the corresponding filename for each slide, write meaningful alt text, and update each `figcaption` with accurate context and any required credit. Landscape photos work well; images fill the frame and may be cropped. Without JavaScript, the first slide remains visible and the inactive controls stay hidden.
 
 ## Color theme
-Rich & Modern is the permanent theme: navy, teal, and copper with rounded sans-serif fonts. Every page links directly to `css/themes.css`, so the styling also works without JavaScript. There is no theme selector or saved-theme handling; previous browser selections no longer affect the appearance. Edit the palette and typography tokens in `css/themes.css`.
+Rich & Modern is the permanent theme: navy, teal, and copper with rounded sans-serif fonts. All styling lives in `css/styles.css`, so it works without JavaScript. There is no theme selector or saved-theme handling; previous browser selections no longer affect the appearance. Edit the palette and typography tokens in the `:root` block of `css/styles.css`.
 
 ## Before presenting or submitting
 - Replace the illustrative "Everyday Impact" name, EI mark, colors, and typography if the team chooses a different brand.

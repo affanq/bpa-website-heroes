@@ -112,7 +112,6 @@ p { margin-top: 0; }
 .image-placeholder { min-height: 240px; display: grid; place-items: center; padding: 20px; background: linear-gradient(135deg, var(--color-image-start), var(--color-image-end)); color: var(--color-primary); text-align: center; font-weight: 800; border-radius: var(--radius-card); }
 .profile-photo { display: block; width: 100%; height: 240px; object-fit: cover; object-position: center 42%; }
 .profile-photo--headshot { object-position: center top; }
-.profile-card .profile-photo--headshot { height: auto; aspect-ratio: 4 / 3; }
 .profile-intro .profile-photo--headshot { height: auto; aspect-ratio: 5 / 4; }
 .profile-body { padding: 27px; }
 .profile-body h2 { font-size: 2rem; }

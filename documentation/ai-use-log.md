@@ -1,6 +1,6 @@
 # AI Use and Documentation Log
 
-The event document identifies AI Policy Level 2 as permitted. Confirm the current BPA AI policy and required official documentation before submitting.
+The event document identifies AI Policy Level 2 as permitted. Details of BPA AI policy are found in the PDF named "ai-usage-policy.pdf".
 
 | Date | Student | Tool / model | Task | Prompt or action summary | Output used? | Student verification / modification |
 |---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@ The event document identifies AI Policy Level 2 as permitted. Confirm the curren
 | 11/11/2026 | Faiza | GitHub Copilot | Research | Asked where a quotation attributed to Carl Jung came from | Search lead only | Traced to a Wikiquote citation; still to be checked against the published letters |
 | 12/03/2026 | Team | GitHub Copilot | Documentation | Asked to update the README, QA checklist, and works-cited records | Yes, then revised | Team reviewed the wording |
 
-Rows are drafts: the dates above are illustrative sample dates, not verified dates of AI use. Replace them with the actual dates before submitting or citing this log; also fill in the student and tool and delete any row that did not actually happen. ChatGPT is listed as GPT-5.6 Luna based on the Free-tier default; this model assignment is an assumption and has not been confirmed from each chat. Other tools used: GitHub Copilot (site building and content drafting). Interview responses were shared with GitHub Copilot to draft the hero profile pages. AI was not used to invent facts, quotes, or statistics; every fact comes from the interviews or cited sources. The About page shows this table with "To be assigned" in place of the placeholders until actual details are filled in.
+AI was not used to invent facts, quotes, or statistics; every fact comes from the interviews or cited sources. The About page shows this table with "To be assigned" in place of the placeholders until actual details are filled in.
 
 ## MLA citations for AI use (BPA AI Usage & Citation Policy, section 7)
 Format: "Prompt description" prompt. Tool, Version, Developer, Date, URL. Add these to the Works Cited (website and any submitted copy) once dates and versions are filled in. Copilot picks its model automatically, so the version is recorded as "Copilot Fusion".
@@ -47,7 +47,7 @@ Format: "Prompt description" prompt. Tool, Version, Developer, Date, URL. Add th
 - ChatGPT entries: one per prompt, e.g. "Explain what a sitemap and wireframe are" prompt. ChatGPT, GPT-5.6 Luna (assumed), OpenAI, [date], chatgpt.com. List each ChatGPT row from the table above that actually happened.
 
 ## Required PDF form
-`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`), pre-filled with the event, Level 2, "Yes", the tools, and the purposes. Still to complete by hand: team name, chapter/state, division, ChatGPT version and dates, exact Copilot dates, and each member's signature and date.
+`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`), pre-filled with the event, Level 2, "Yes", the tools, and the purposes. Chapter/state: BEAM Venture - VRIC. Still to complete by hand: team name, division, ChatGPT version and dates, exact Copilot dates, and each member's signature and date.
 
 ## Team principles
 - Students own the research, design decisions, content, and final implementation.

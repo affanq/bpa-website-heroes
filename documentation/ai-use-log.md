@@ -49,7 +49,7 @@ Format: "Prompt description" prompt. Tool, Version, Developer, Date, URL. Add th
 - ChatGPT entries: one per prompt, e.g. "Explain what a sitemap and wireframe are" prompt. ChatGPT, GPT-5.6 Luna (assumed), OpenAI, [date], chatgpt.com. List each ChatGPT row from the table above that actually happened.
 
 ## Required PDF form
-`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`), pre-filled with the event, Level 2, "Yes", the tools, and the purposes. Chapter/state: BEAM Venture - VRIC. Still to complete by hand: team name, division, ChatGPT version and dates, exact Copilot dates, and each member's signature and date.
+`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`). The submission bundle includes four copies filled with the event, team details, Level 2, tools, date ranges from this log, and purposes. The ChatGPT model remains unverified; each team member must sign and date their copy.
 
 ## Team principles
 - Students own the research, design decisions, content, and final implementation.

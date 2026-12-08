@@ -24,7 +24,7 @@ These checks were moved out of the visitor-facing pages; removing the notices do
 - [ ] Confirm permission for Vijay Shah's portrait and the Humanist Academy classroom photo, including releases for identifiable students where required.
 - [ ] Confirm Vijay Shah's interview date and add it to the source note.
 - [ ] Obtain an approved portrait of Rehan Ahmed to replace the initials graphic on his profile and Spotlight card.
-- [ ] Confirm permission for the HHRD relief-work photo.
+- [ ] Confirm photographer credit for the relief photos provided by Rehan Ahmed.
 - [ ] Confirm Rehan Ahmed's interview date and add it to the source note.
 - [ ] Obtain Rehan Ahmed's approval of the adapted interview wording.
 - [ ] Confirm Brinda Shah's response date and approval of the edited interview text.

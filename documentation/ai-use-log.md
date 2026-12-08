@@ -1,6 +1,6 @@
 # AI Use and Documentation Log
 
-The event document identifies AI Policy Level 2 as permitted. Details of BPA AI policy are found in the PDF named "ai-usage-policy.pdf".
+The event document identifies AI Policy Level 2 as permitted.
 
 | Date | Student | Tool / model | Task | Prompt or action summary | Output used? | Student verification / modification |
 |---|---|---|---|---|---|---|
@@ -29,6 +29,7 @@ The event document identifies AI Policy Level 2 as permitted. Details of BPA AI 
 | 12/01/2026 | Myra | ChatGPT (GPT-5.6 Luna) | Hosting | Asked what GitHub Pages is and how Git commits work | Explanation only | Followed official docs to publish; tested the live link |
 | 12/02/2026 | Haya | ChatGPT (GPT-5.6 Luna) | Presentation | Asked to proofread presentation script | Partly | Practiced the delivery ourselves |
 | 11/24/2026 | Team | GitHub Copilot | Content and profiles | Gave interview responses and asked for hero profile pages (Q&A, impact section, quote band) | Yes, then revised | Reviewed against the interview responses; revised after team feedback; approvals still being confirmed |
+| 11/28/2026 | Team | GitHub Copilot | Rehan's profile | Adapted Rehan Ahmed's interview responses for a broader audience and created his Hero #2 profile | Yes, then revised | Team approved the adapted responses before profile creation; publication approval remains to be confirmed |
 | 11/27/2026 | Team | GitHub Copilot | Site building | Asked for page edits, the Splitforms nomination form, and the submission status overlay | Yes, then revised | Tested in a browser; team reviewed the pages and requested changes |
 | 11/15/2026 | Team | GitHub Copilot | Photos | Asked to crop, rename, and place hero photos | Yes | Team checked each photo and supplied the facts for captions |
 | 11/11/2026 | Faiza | GitHub Copilot | Research | Asked where a quotation attributed to Carl Jung came from | Search lead only | Traced to a Wikiquote citation; still to be checked against the published letters |
@@ -40,6 +41,7 @@ AI was not used to invent facts, quotes, or statistics; every fact comes from th
 Format: "Prompt description" prompt. Tool, Version, Developer, Date, URL. Add these to the Works Cited (website and any submitted copy) once dates and versions are filled in. Copilot picks its model automatically, so the version is recorded as "Copilot Fusion".
 
 - "Turn hero interview responses into a profile page" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
+- "Adapt Rehan Ahmed's interview responses for a broader audience and create his profile" prompt. GitHub Copilot, Fusion version, GitHub, 28 Nov. 2026, github.com/features/copilot.
 - "Build the Splitforms nomination form and submission status overlay" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
 - "Crop, rename, and place hero photos" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
 - "Find the source of a quotation attributed to Carl Jung" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.

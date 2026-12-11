@@ -46,10 +46,10 @@ Format: "Prompt description" prompt. Tool, Version, Developer, Date, URL. Add th
 - "Crop, rename, and place hero photos" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
 - "Find the source of a quotation attributed to Carl Jung" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
 - "Update the README, QA checklist, and works-cited records" prompt. GitHub Copilot, Fusion version, GitHub, [date], github.com/features/copilot.
-- ChatGPT entries: one per prompt, e.g. "Explain what a sitemap and wireframe are" prompt. ChatGPT, GPT-5.6 Luna (assumed), OpenAI, [date], chatgpt.com. List each ChatGPT row from the table above that actually happened.
+- ChatGPT entries: one per prompt, e.g. "Explain what a sitemap and wireframe are" prompt. ChatGPT, GPT-5.6 Luna, OpenAI, [date], chatgpt.com. List each ChatGPT row from the table above that actually happened.
 
 ## Required PDF form
-`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`). The submission bundle includes four copies filled with the event, team details, Level 2, tools, date ranges from this log, and purposes. The ChatGPT model remains unverified; each team member must sign and date their copy.
+`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`). The submission bundle (`WDT-955-ML-0218311.pdf`) includes one copy each for Myra, Haya, and Faiza, labeled "Name (Contestant ID) - Team ID". Section 2 of each copy summarizes that member's use by task area, and a "Section 2 (continued)" page after it lists every entry from this log for that member, including whole-team entries. Each contestant must sign and date their copy.
 
 ## Team principles
 - Students own the research, design decisions, content, and final implementation.

@@ -14,6 +14,7 @@ This is a **student-editable, static website foundation** for BPA event 955, Web
 - `js/main.js`: mobile navigation, homepage carousel, dynamic footer year, nomination form submission
 - `assets/`: location for team-created images, video, icons, and other media
 - `documentation/`: brand, research, citation, AI-use, and QA templates
+- `.vercelignore`: allowlist for the Vercel deployment; only the root HTML pages, `assets/`, `css/`, and `js/` are deployed, so `documentation/`, Markdown, and text notes are never published
 
 The main menu contains Home, Hero Spotlight, Get Involved, Nominate a Hero, and About. Community Impact is nested within each hero's detail page, not a separate main-menu destination. Each detail page has a back link to Hero Spotlight and a direct `#community-impact` link. The pages use the event's allowed page types; verify the final structure against the current event requirements.
 

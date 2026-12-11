@@ -1,0 +1,11 @@
+# Deploy only the public website. Everything else (documentation/, README, notes)
+# stays in the repository but is never uploaded to or served by Vercel.
+/*
+!/*.html
+!/assets
+!/css
+!/js
+
+# Notes inside allowed folders
+*.md
+*.txt

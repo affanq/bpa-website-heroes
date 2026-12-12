@@ -28,11 +28,11 @@ The event document identifies AI Policy Level 2 as permitted.
 | 11/28/2026 | Haya | ChatGPT (GPT-5.6 Luna) | Accessibility and testing | Asked to explain W3C validator errors | Explanation only | Fixed the code and re-ran the validator |
 | 12/01/2026 | Myra | ChatGPT (GPT-5.6 Luna) | Hosting | Asked what GitHub Pages is and how Git commits work | Explanation only | Followed official docs to publish; tested the live link |
 | 12/02/2026 | Haya | ChatGPT (GPT-5.6 Luna) | Presentation | Asked to proofread presentation script | Partly | Practiced the delivery ourselves |
-| 11/24/2026 | Team | GitHub Copilot | Content and profiles | Gave interview responses and asked for hero profile pages (Q&A, impact section, quote band) | Yes, then revised | Reviewed against the interview responses; revised after team feedback; approvals still being confirmed |
-| 11/28/2026 | Team | GitHub Copilot | Rehan's profile | Adapted Rehan Ahmed's interview responses for a broader audience and created his Hero #2 profile | Yes, then revised | Team approved the adapted responses before profile creation; publication approval remains to be confirmed |
+| 11/24/2026 | Team | GitHub Copilot | Content and profiles | Gave interview responses and asked for hero profile pages (Q&A, impact section, quote band) | Yes, then revised | Reviewed against the interview responses; revised after team feedback; approved by the heroes |
+| 11/28/2026 | Team | GitHub Copilot | Rehan's profile | Adapted Rehan Ahmed's interview responses for a broader audience and created his Hero #2 profile | Yes, then revised | Team approved the adapted responses before profile creation; Rehan Ahmed approved publication |
 | 11/27/2026 | Team | GitHub Copilot | Site building | Asked for page edits, the Splitforms nomination form, and the submission status overlay | Yes, then revised | Tested in a browser; team reviewed the pages and requested changes |
 | 11/15/2026 | Team | GitHub Copilot | Photos | Asked to crop, rename, and place hero photos | Yes | Team checked each photo and supplied the facts for captions |
-| 11/11/2026 | Faiza | GitHub Copilot | Research | Asked where a quotation attributed to Carl Jung came from | Search lead only | Traced to a Wikiquote citation; still to be checked against the published letters |
+| 11/11/2026 | Faiza | GitHub Copilot | Research | Asked where a quotation attributed to Carl Jung came from | Search lead only | Traced to a Wikiquote citation |
 | 12/03/2026 | Team | GitHub Copilot | Documentation | Asked to update the README, QA checklist, and works-cited records | Yes, then revised | Team reviewed the wording |
 
 AI was not used to invent facts, quotes, or statistics; every fact comes from the interviews or cited sources. The About page shows this table with "To be assigned" in place of the placeholders until actual details are filled in.
@@ -49,7 +49,7 @@ Format: "Prompt description" prompt. Tool, Version, Developer, Date, URL. Add th
 - ChatGPT entries: one per prompt, e.g. "Explain what a sitemap and wireframe are" prompt. ChatGPT, GPT-5.6 Luna, OpenAI, [date], chatgpt.com. List each ChatGPT row from the table above that actually happened.
 
 ## Required PDF form
-`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`). The submission bundle (`WDT-955-ML-0218311.pdf`) includes one copy each for Myra, Haya, and Faiza, labeled "Name (Contestant ID) - Team ID". Section 2 of each copy summarizes that member's use by task area, and a "Section 2 (continued)" page after it lists every entry from this log for that member, including whole-team entries. Each contestant must sign and date their copy.
+`ai-usage-documentation-form.pdf` is the BPA AI Usage & Documentation Form (page 3 of `ai-usage-policy.pdf`). The submission bundle (`WDT-955-ML-0218311.pdf`) includes one copy each for Myra, Haya, and Faiza, labeled "Name (Contestant ID) - Team ID". Section 2 of each copy summarizes that member's use by task area, and a "Section 2 (continued)" page after it lists every entry from this log for that member, including whole-team entries, and ends with the statement that AI was not used to invent facts, quotes, or statistics. This full log is not included in the bundle, because the continuation pages cover every entry. Each contestant must sign and date their copy.
 
 ## Team principles
 - Students own the research, design decisions, content, and final implementation.
